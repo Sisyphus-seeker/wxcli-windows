@@ -13,7 +13,7 @@ ecb = "0.2"
 cipher = { version = "0.5", features = ["block-padding"] }
 rusqlite = { version = "0.40", features = ["bundled"] }
 md5 = "0.8"
-base64 = "0.22"
+base64 = "0.23"
 thiserror = "2"
 serde = { version = "1", features = ["derive"] }
 hex = "0.4"
